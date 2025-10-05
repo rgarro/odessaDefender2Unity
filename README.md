@@ -11,7 +11,7 @@ https://play.unity.com/mg/other/odessadefender2-pre1
 Music Loop
 https://soundcloud.com/dorje-trolo/landing-nosara
 
-Buy Me a Beer, Starbucks Expresso or send a cheese burguer .... [Paypal](https://www.paypal.me/gospelOfLuke/25).
+Did you like it? send me funds,help me to pay my MIT major .... [Paypal](https://www.paypal.me/gospelOfLuke/25).
 
 
 Download Model: https://sketchfab.com/3d-models/lockheed-ac-130-c90e77e03f9945ab85cc65acf29225e0
